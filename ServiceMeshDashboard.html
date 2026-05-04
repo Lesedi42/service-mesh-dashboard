@@ -19,7 +19,6 @@
         .gbg::before { content:''; position:fixed; top:-100px; left:-100px; width:350px; height:350px; border-radius:50%; background:radial-gradient(circle,rgba(0,255,136,0.05) 0%,transparent 70%); filter:blur(40px); }
         .gbg::after  { content:''; position:fixed; bottom:-100px; right:-100px; width:350px; height:350px; border-radius:50%; background:radial-gradient(circle,rgba(0,200,255,0.05) 0%,transparent 70%); filter:blur(40px); }
 
-        /* HEADER */
         .hdr { position:sticky; top:0; z-index:100; background:rgba(6,9,18,0.97); border-bottom:1px solid var(--border-hi); backdrop-filter:blur(20px); box-shadow:0 4px 40px rgba(0,0,0,0.7),0 1px 0 rgba(0,255,136,0.06); }
         .hdr-inner { max-width:1440px; margin:0 auto; padding:14px 22px; display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; }
         .logo { display:flex; align-items:center; gap:12px; }
@@ -35,14 +34,12 @@
         .live-dot { width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 7px var(--green); animation:blink 1.4s ease-in-out infinite; }
         @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.25;} }
 
-        /* MAIN */
         .main { max-width:1440px; margin:0 auto; padding:26px 22px; position:relative; z-index:1; }
         .sec-hdr { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
         .sec-title { font-family:'Orbitron',monospace; font-size:0.66rem; font-weight:700; color:var(--dim); letter-spacing:3px; text-transform:uppercase; white-space:nowrap; }
         .sec-line { flex:1; height:1px; background:linear-gradient(90deg,var(--border-hi),transparent); }
         .sec-hint { font-size:0.56rem; color:var(--dim); letter-spacing:1px; white-space:nowrap; }
 
-        /* OVERVIEW */
         .ov-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:26px; }
         .ov-card { padding:16px; background:var(--bg2); border:1px solid var(--border); border-radius:8px; position:relative; overflow:hidden; }
         .ov-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; }
@@ -58,13 +55,9 @@
         .ov-card.p .ov-val { color:var(--pink); }
         .ov-sub { font-size:0.62rem; color:var(--mid); }
 
-        /* LAYOUT */
         .content-cols { display:grid; grid-template-columns:1fr 320px; gap:18px; align-items:start; }
-
-        /* NODE GRID */
         .nodes-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(275px,1fr)); gap:14px; }
 
-        /* NODE CARD */
         .node-card { background:var(--bg2); border:1px solid var(--border); border-radius:10px; padding:18px; cursor:pointer; transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease; position:relative; overflow:hidden; }
         .node-card::after { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 0%,var(--nc-glow,rgba(0,255,136,0.06)),transparent 65%); opacity:0; transition:opacity .3s; pointer-events:none; }
         .node-card:hover { transform:translateY(-4px); border-color:var(--nc,var(--border)); box-shadow:0 14px 36px rgba(0,0,0,0.5),0 0 0 1px var(--nc,var(--border)); }
@@ -92,7 +85,6 @@
         .mtag { font-size:0.55rem; padding:2px 6px; border-radius:3px; background:var(--bg3); border:1px solid var(--border); color:var(--mid); }
         .n-foot { display:flex; justify-content:space-between; align-items:center; padding-top:8px; border-top:1px solid var(--border); font-size:0.6rem; color:var(--dim); }
 
-        /* LIVE FEED */
         .feed-panel { background:var(--bg2); border:1px solid var(--border-hi); border-radius:10px; overflow:hidden; position:sticky; top:70px; }
         .feed-head { padding:13px 15px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
         .feed-title { font-family:'Orbitron',monospace; font-size:0.65rem; font-weight:700; color:var(--green); letter-spacing:2px; }
@@ -115,12 +107,10 @@
         .fi-tx { font-size:0.52rem; color:var(--dim); margin-top:1px; }
         .feed-empty { padding:30px 15px; text-align:center; font-size:0.7rem; color:var(--dim); }
 
-        /* SOURCE BADGE */
         .src-badge { display:inline-flex; align-items:center; gap:5px; font-size:0.58rem; padding:2px 8px; border-radius:3px; font-weight:700; letter-spacing:1px; }
         .src-badge.live { background:rgba(0,255,136,0.12); color:var(--green); border:1px solid rgba(0,255,136,0.3); }
         .src-badge.demo { background:rgba(255,214,10,0.1); color:var(--yellow); border:1px solid rgba(255,214,10,0.25); }
 
-        /* MODAL */
         .modal-overlay { position:fixed; inset:0; z-index:500; background:rgba(0,0,0,0.88); backdrop-filter:blur(10px); display:none; align-items:center; justify-content:center; padding:20px; }
         .modal-overlay.open { display:flex; }
         .modal { background:var(--bg2); border:1px solid var(--border-hi); border-radius:12px; width:100%; max-width:640px; max-height:90vh; overflow-y:auto; animation:mIn .18s ease; }
@@ -149,9 +139,7 @@
         .mode-n { font-size:0.74rem; font-weight:700; margin-bottom:2px; }
         .mode-p { font-size:0.63rem; color:var(--mid); }
         .url-box { padding:9px 11px; background:var(--bg); border:1px solid var(--border); border-radius:6px; font-size:0.68rem; color:var(--cyan); word-break:break-all; line-height:1.6; }
-        .url-none { color:var(--dim); font-style:italic; }
 
-        /* FOOTER */
         .footer { border-top:1px solid var(--border); padding:12px 22px; max-width:1440px; margin:0 auto; display:flex; justify-content:space-between; font-size:0.6rem; color:var(--dim); flex-wrap:wrap; gap:6px; position:relative; z-index:1; }
 
         ::-webkit-scrollbar { width:5px; }
@@ -200,7 +188,7 @@
     <div class="sec-hdr">
         <span class="sec-title">Network Overview</span>
         <div class="sec-line"></div>
-        <span id="src-badge" class="src-badge demo">⚠ DEMO DATA</span>
+        <span id="src-badge" class="src-badge demo">⚠ CONNECTING…</span>
     </div>
     <div class="ov-grid">
         <div class="ov-card g"><div class="ov-lbl">🟢 Online Nodes</div><div class="ov-val" id="ov-online">—</div><div class="ov-sub" id="ov-sub">Scanning…</div></div>
@@ -228,7 +216,7 @@
                 <div class="ft-cell"><span class="ft-lbl">Top Node</span><span class="ft-val" style="font-size:.72rem;" id="ft-top">—</span></div>
             </div>
             <div class="feed-list" id="feed-list">
-                <div class="feed-empty">Waiting for payment events…</div>
+                <div class="feed-empty">Connecting to nodes…</div>
             </div>
         </div>
     </div>
@@ -240,7 +228,6 @@
     <span>7-NODE x402 · POLLING EVERY 5s</span>
 </div>
 
-<!-- MODAL -->
 <div class="modal-overlay" id="modal-overlay" onclick="handleOvClick(event)">
     <div class="modal">
         <div class="m-bar" id="m-bar"></div>
@@ -257,47 +244,50 @@
 
 <script>
 // ═══════════════════════════════════════════════
-//  NODE CONFIG
-//  After deploying to Render, replace null with
-//  your real URL e.g. "https://my-node.onrender.com"
+//  ALL 7 NODES — LIVE RENDER URLs
 // ═══════════════════════════════════════════════
 const NODES = [
-    { id:1, name:"Identity Validator",   icon:"🔐", color:"#00ff88", bg:"rgba(0,255,136,0.07)",
+    { id:1, name:"Identity Validator",  icon:"🔐", color:"#00ff88", bg:"rgba(0,255,136,0.07)",
       modes:[{name:"Credit Score",price:"$0.05"},{name:"Wallet Risk",price:"$0.08"}],
       uptime:99.7, description:"Credit scoring + wallet risk classification",
-      url: null },
-    { id:2, name:"Context Refinery",     icon:"🔬", color:"#00c8ff", bg:"rgba(0,200,255,0.07)",
+      url:"https://identity-validator.onrender.com" },
+
+    { id:2, name:"Context Refinery",    icon:"🔬", color:"#00c8ff", bg:"rgba(0,200,255,0.07)",
       modes:[{name:"Docs",price:"$0.02"},{name:"News",price:"$0.02"},{name:"Signal",price:"$0.03"},{name:"Financial",price:"$0.04"}],
       uptime:98.2, description:"4-mode URL refinement for LLM agents",
-      url: null },
-    { id:3, name:"Yield & Gas Oracle",   icon:"⛽", color:"#ff2d6b", bg:"rgba(255,45,107,0.07)",
+      url:"https://context-refinery.onrender.com" },
+
+    { id:3, name:"Yield & Gas Oracle",  icon:"⛽", color:"#ff2d6b", bg:"rgba(255,45,107,0.07)",
       modes:[{name:"Yield",price:"$0.03"},{name:"Gas Forecast",price:"$0.04"}],
       uptime:97.8, description:"Cross-chain yield + gas forecasting",
-      url: null },
-    { id:4, name:"Portfolio Analyzer",   icon:"💼", color:"#ffd60a", bg:"rgba(255,214,10,0.07)",
+      url:"https://yield-gas-oracle.onrender.com" },
+
+    { id:4, name:"Portfolio Analyzer",  icon:"💼", color:"#ffd60a", bg:"rgba(255,214,10,0.07)",
       modes:[{name:"Basic",price:"$0.05"},{name:"Detailed",price:"$0.10"},{name:"Full",price:"$0.18"}],
       uptime:99.1, description:"Wallet asset composition + risk scoring",
-      url: null },
-    { id:5, name:"Token Launch Vetter",  icon:"🔍", color:"#a855f7", bg:"rgba(168,85,247,0.07)",
+      url:"https://portfolio-analyzer-kd1g.onrender.com" },
+
+    { id:5, name:"Token Launch Vetter", icon:"🔍", color:"#a855f7", bg:"rgba(168,85,247,0.07)",
       modes:[{name:"Quick",price:"$0.04"},{name:"Standard",price:"$0.09"},{name:"Full",price:"$0.18"}],
       uptime:98.9, description:"Token safety scoring + rug pull detection",
-      url: null },
-    { id:6, name:"MEV Shield Sentinel",  icon:"🛡️", color:"#ff7b2d", bg:"rgba(255,123,45,0.07)",
+      url:"https://token-launch-vetter.onrender.com" },
+
+    { id:6, name:"MEV Shield Sentinel", icon:"🛡️", color:"#ff7b2d", bg:"rgba(255,123,45,0.07)",
       modes:[{name:"Detect",price:"$0.03"},{name:"Simulate",price:"$0.08"},{name:"Protect",price:"$0.15"}],
       uptime:96.5, description:"MEV attack detection + private mempool routing",
-      url: null },
-    { id:7, name:"Cross-Chain Bridge",   icon:"🌉", color:"#2dffcc", bg:"rgba(45,255,204,0.07)",
+      url:"https://mev-shield-sentinel.onrender.com" },
+
+    { id:7, name:"Cross-Chain Bridge",  icon:"🌉", color:"#2dffcc", bg:"rgba(45,255,204,0.07)",
       modes:[{name:"Quote",price:"$0.01"},{name:"Route",price:"$0.05"},{name:"Execute",price:"$0.12"}],
       uptime:97.3, description:"Optimal cross-chain routing + bridge fee aggregation",
-      url: null },
+      url:"https://crosschain-bridge.onrender.com" },
 ];
 
 // ═══════════════════════════════════════════════
 //  STATE
 // ═══════════════════════════════════════════════
 const S = {};
-let anyLive = false, sessionRev = 0, sessionTx = 0;
-let feedEvents = [], nodeTotals = {};
+let anyLive=false, sessionRev=0, sessionTx=0, feedEvents=[], nodeTotals={};
 
 NODES.forEach(n => {
     S[n.id] = { status:'checking', latency:null, revenue:0, transactions:0, uptime:n.uptime, history:genHist(), isLive:false };
@@ -311,35 +301,38 @@ function genHist() {
 }
 
 // ═══════════════════════════════════════════════
-//  DEMO DATA
+//  FALLBACK DEMO (used only if node unreachable)
 // ═══════════════════════════════════════════════
-const DEMO = {1:{r:125,t:2500},2:{r:20,t:667},3:{r:40,t:1143},4:{r:100,t:1000},5:{r:60,t:750},6:{r:75,t:938},7:{r:85,t:1063}};
-
-function demoStats(node) {
-    const b=DEMO[node.id], d=(Math.random()-.48)*0.4;
-    return { revenue:+(b.r*(1+d*0.01)).toFixed(2), transactions:Math.max(0,b.t+Math.round((Math.random()-.4)*3)),
-             uptime:+(node.uptime+(Math.random()-.5)*0.3).toFixed(2), latency:Math.round(35+Math.random()*100),
-             status:Math.random()>0.06?'online':'offline' };
+const DEMO={1:{r:125,t:2500},2:{r:20,t:667},3:{r:40,t:1143},4:{r:100,t:1000},5:{r:60,t:750},6:{r:75,t:938},7:{r:85,t:1063}};
+function demoStats(node){
+    const b=DEMO[node.id],d=(Math.random()-.48)*0.4;
+    return{revenue:+(b.r*(1+d*0.01)).toFixed(2),transactions:Math.max(0,b.t+Math.round((Math.random()-.4)*3)),
+           uptime:+(node.uptime+(Math.random()-.5)*0.3).toFixed(2),latency:Math.round(35+Math.random()*100),status:Math.random()>0.06?'online':'offline'};
 }
 
 // ═══════════════════════════════════════════════
-//  FETCH REAL /stats
+//  FETCH REAL /stats FROM RENDER
 // ═══════════════════════════════════════════════
 async function fetchStats(node) {
-    if(!node.url) return null;
     const t0=performance.now();
     try {
-        const ctrl=new AbortController(); setTimeout(()=>ctrl.abort(),5000);
+        const ctrl=new AbortController();
+        setTimeout(()=>ctrl.abort(), 8000); // 8s timeout — allows for Render cold start
         const res=await fetch(`${node.url}/stats`,{signal:ctrl.signal,headers:{'Accept':'application/json'}});
         if(!res.ok) return null;
         const data=await res.json();
-        return { revenue:Number(data.revenue)||0, transactions:Number(data.transactions)||0,
-                 uptime:Number(data.uptime)||node.uptime, latency:Number(data.latency)||Math.round(performance.now()-t0), status:'online' };
+        return{
+            revenue:   Number(data.revenue)      || 0,
+            transactions: Number(data.transactions) || 0,
+            uptime:    Number(data.uptime)        || node.uptime,
+            latency:   Number(data.latency)       || Math.round(performance.now()-t0),
+            status:    'online'
+        };
     } catch { return null; }
 }
 
 // ═══════════════════════════════════════════════
-//  POLL NODE
+//  POLL ONE NODE
 // ═══════════════════════════════════════════════
 async function pollNode(node) {
     const prev={...S[node.id]};
@@ -357,8 +350,7 @@ async function pollNode(node) {
         const perTx=txDelta>0?((stats.revenue-(prev.revenue||stats.revenue))/txDelta):0;
         for(let i=0;i<Math.min(txDelta,3);i++){
             const m=node.modes[Math.floor(Math.random()*node.modes.length)];
-            const amt=isLive?Math.abs(perTx||parseFloat(m.price.replace('$',''))):parseFloat(m.price.replace('$',''))*(0.8+Math.random()*0.8);
-            addFeed(node,amt,m.name);
+            addFeed(node,isLive?Math.abs(perTx||parseFloat(m.price.replace('$',''))):parseFloat(m.price.replace('$',''))*(0.8+Math.random()*0.8),m.name);
         }
     } else if(!isLive&&stats.status==='online'&&Math.random()<0.45){
         const m=node.modes[Math.floor(Math.random()*node.modes.length)];
@@ -379,7 +371,7 @@ function addFeed(node,amount,modeName){
 
 function renderFeed(){
     const list=document.getElementById('feed-list');
-    if(feedEvents.length===0){list.innerHTML='<div class="feed-empty">Waiting for payment events…</div>';return;}
+    if(!feedEvents.length){list.innerHTML='<div class="feed-empty">Waiting for payment events…</div>';return;}
     list.innerHTML=feedEvents.slice(0,60).map(e=>`
         <div class="feed-item">
             <div class="fi-top"><span class="fi-node" style="color:${e.color}">${e.icon} ${e.node}</span><span class="fi-amount">+$${e.amount.toFixed(4)}</span></div>
@@ -389,7 +381,7 @@ function renderFeed(){
     set('feed-count',`${feedEvents.length} events`);
     set('ft-session',sessionRev.toFixed(2)); set('ft-txcount',sessionTx);
     set('hdr-session',sessionRev.toFixed(2));
-    if(feedEvents.length>0) set('ft-last',`$${feedEvents[0].amount.toFixed(4)}`);
+    if(feedEvents.length) set('ft-last',`$${feedEvents[0].amount.toFixed(4)}`);
     const top=Object.entries(nodeTotals).sort((a,b)=>b[1]-a[1])[0];
     if(top){const tn=NODES.find(n=>n.id===parseInt(top[0]));if(tn)set('ft-top',tn.icon+' '+tn.name.split(' ')[0]);}
 }
@@ -445,13 +437,20 @@ function updateSummary(){
     const txn=NODES.reduce((s,n)=>s+(S[n.id].transactions||0),0);
     const lats=NODES.map(n=>S[n.id].latency).filter(Boolean);
     const avgLat=lats.length?Math.round(lats.reduce((a,b)=>a+b,0)/lats.length):null;
-    set('hdr-online',online); set('hdr-daily',daily.toFixed(0));
+    set('hdr-online',online);
+    set('hdr-daily',daily.toFixed(0));
     set('hdr-monthly',(daily*30).toLocaleString(undefined,{maximumFractionDigits:0}));
-    set('ov-online',online); set('ov-sub',online===NODES.length?'All systems operational':`${NODES.length-online} node(s) offline`);
-    set('ov-txn',txn.toLocaleString()); set('ov-daily',daily.toFixed(0));
+    set('ov-online',online);
+    set('ov-sub',online===NODES.length?'All systems operational':`${NODES.length-online} node(s) offline`);
+    set('ov-txn',txn.toLocaleString());
+    set('ov-daily',daily.toFixed(0));
     set('ov-lat',avgLat?avgLat+'ms':'<100ms');
     const badge=document.getElementById('src-badge');
-    if(badge){badge.className='src-badge '+(anyLive?'live':'demo');badge.textContent=anyLive?'● LIVE DATA':'⚠ DEMO DATA';}
+    if(badge){
+        const liveCount=NODES.filter(n=>S[n.id].isLive).length;
+        badge.className='src-badge '+(liveCount>0?'live':'demo');
+        badge.textContent=liveCount>0?`● ${liveCount}/7 LIVE`:'⚠ DEMO DATA';
+    }
 }
 
 function renderAll(){
@@ -460,14 +459,15 @@ function renderAll(){
 }
 
 // ═══════════════════════════════════════════════
-//  POLL LOOP
+//  POLL LOOP — 5 seconds
 // ═══════════════════════════════════════════════
 async function pollAll(){ await Promise.all(NODES.map(n=>pollNode(n))); renderAll(); }
 
 async function init(){
     renderAll();
+    // stagger initial polls so UI updates progressively
     for(const n of NODES){ await pollNode(n); renderAll(); }
-    setInterval(pollAll,5000);
+    setInterval(pollAll, 5000);
 }
 
 // ═══════════════════════════════════════════════
@@ -478,11 +478,11 @@ function openModal(id){
     document.getElementById('m-bar').style.background=`linear-gradient(90deg,transparent,${node.color},transparent)`;
     document.getElementById('m-icon').textContent=node.icon;
     const mt=document.getElementById('m-title'); mt.textContent=node.name; mt.style.color=node.color;
-    document.getElementById('m-sub-modal').textContent=`NODE-0${node.id} · ${st.isLive?'LIVE DATA':'DEMO DATA'} · ${node.description}`;
+    document.getElementById('m-sub-modal').textContent=`NODE-0${node.id} · ${st.isLive?'🔴 LIVE DATA':'🟡 DEMO DATA'} · ${node.description}`;
     const sc=st.status==='online'?'#00ff88':'#ff2d6b';
     const score=(91+Math.random()*8).toFixed(1);
     document.getElementById('m-body').innerHTML=`
-        <div class="m-sec"><div class="m-sec-t">Live Stats</div>
+        <div class="m-sec"><div class="m-sec-t">Live Stats from ${node.url}</div>
         <div class="m-met-grid">
             <div class="m-met"><div class="m-met-l">Status</div><div class="m-met-v" style="color:${sc};font-size:.78rem;text-transform:uppercase">${st.status}</div></div>
             <div class="m-met"><div class="m-met-l">Revenue</div><div class="m-met-v" style="color:${node.color}">$${(st.revenue||0).toFixed(2)}</div></div>
@@ -499,8 +499,8 @@ function openModal(id){
         </div>
         <div class="m-sec"><div class="m-sec-t">Modes & Pricing</div>
         <div class="modes-g">${node.modes.map(m=>`<div class="mode-c"><div class="mode-n" style="color:${node.color}">${m.name}</div><div class="mode-p">${m.price}/call</div></div>`).join('')}</div></div>
-        <div class="m-sec"><div class="m-sec-t">Endpoint</div>
-        ${node.url?`<div class="url-box">${node.url}/stats</div>`:`<div class="url-box url-none">Not connected yet — deploy node to Render, then paste your URL here and re-upload this file to GitHub</div>`}</div>`;
+        <div class="m-sec"><div class="m-sec-t">Live Endpoint</div>
+        <div class="url-box">${node.url}/stats</div></div>`;
     document.getElementById('modal-overlay').classList.add('open');
     document.body.style.overflow='hidden';
 }
